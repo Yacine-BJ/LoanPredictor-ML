@@ -12,3 +12,4 @@ The dataset contains the following features:
 ###### HOWPAID: Payment method (e.g., cash, credit card).
 ###### MORTGAGE: Whether the individual has a mortgage (0: No, 1: Yes).
 ###### STORECAR: Whether the person has a store credit card (0: No, 1: Yes).
+###### LOANS : The number of loans a Person has.
